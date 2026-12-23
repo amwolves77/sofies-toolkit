@@ -1,0 +1,7 @@
+*.log
+.netlify
+dev-dist
+dist
+e2e/shots
+node_modules
+tsconfig.tsbuildinfo

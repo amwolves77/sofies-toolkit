@@ -1,0 +1,20 @@
+export interface Achievement { id: string; title: string; text: string; icon: string }
+export const ACHIEVEMENTS: Achievement[] = [
+  { id: "first-step", title: "First step", text: "Tried your first exercise.", icon: "Footprints" },
+  { id: "explorer", title: "Explorer", text: "Tried five different exercises.", icon: "Compass" },
+  { id: "lab-tour", title: "Full lab tour", text: "Tried all fifteen exercises.", icon: "FlaskConical" },
+  { id: "strategy-found", title: "Strategy finder", text: "Saved a strategy that works for you.", icon: "Wrench" },
+  { id: "own-strategy", title: "Your own way", text: "Added a strategy of your own.", icon: "PenLine" },
+  { id: "real-life", title: "Out in the world", text: "Completed a real-life challenge.", icon: "Globe2" },
+  { id: "real-life-5", title: "Everyday maths", text: "Completed five real-life challenges.", icon: "Mountain" },
+  { id: "session-1", title: "Session done", text: "Finished a practice session.", icon: "PlayCircle" },
+  { id: "session-8", title: "Steady practice", text: "Finished eight sessions, at your own pace.", icon: "CalendarCheck" },
+  { id: "brave", title: "Brave practice", text: "Practised a skill you marked as difficult.", icon: "Shield" },
+  { id: "another-way", title: "Another way", text: "Explored a different strategy for a problem.", icon: "Shuffle" },
+  { id: "stretch", title: "Stretch", text: "Tried the Stretch level of an exercise.", icon: "ArrowUpRight" },
+  { id: "reader", title: "Curious mind", text: "Read three lessons in Understand My Brain.", icon: "BookOpen" },
+  { id: "reflector", title: "Reflector", text: "Wrote a journal entry.", icon: "NotebookPen" },
+  { id: "self-aware", title: "Self-aware", text: "Built your strengths and challenges profile.", icon: "UserRound" },
+  { id: "time-detective", title: "Time detective", text: "Logged five time predictions.", icon: "Timer" },
+  { id: "questions-ready", title: "Ready to ask", text: "Prepared questions for a conversation.", icon: "MessagesSquare" },
+];

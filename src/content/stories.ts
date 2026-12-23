@@ -1,0 +1,28 @@
+export interface Story { id: string; person: string; headline: string; source: string; url: string; kind: "Written" | "Video" | "Podcast"; summary: string; takeaway: string; themes: string[]; youtubeId?: string }
+/** All stories are real first-person accounts published by the organisations listed. Summaries paraphrase the originals; read or watch the source for the full story. Verified 16 Dec 2026. */
+export const STORIES: Story[] = [
+  { id: "victoria", person: "Victoria, 15", headline: "My Maths Mess", source: "Dyscalculia Network", url: "https://dyscalculianetwork.com/my-maths-mess/", kind: "Written",
+    summary: "Victoria thrived in English and history but found maths, sale prices and analogue clocks very hard, and blamed herself for years. Her diagnosis felt like a weight lifted. She went on to write and publish a children's book, My Math Mess, to help other kids.",
+    takeaway: "Struggling with maths does not make anyone less smart or capable.", themes: ["Understanding yourself", "Strengths"] },
+  { id: "rose", person: "Rose, 18", headline: "BBC Young Reporter of the Year", source: "Dyscalculia Network", url: "https://dyscalculianetwork.com/bbc-young-reporter-of-the-year-rose/", kind: "Written",
+    summary: "Rose, one of the national winners of the BBC Young Reporter competition in 2022, describes how numbers, clocks, money and sequencing are hard for her, and the strategies she has built, like phone timers and using songs to feel how long time is (three songs is about ten minutes for her).",
+    takeaway: "Creative strategies, like measuring time in songs, are real solutions.", themes: ["Strategies", "Time"] },
+  { id: "rose-bbc", person: "Rose, 18", headline: "BBC Reporter Rose has dyscalculia", source: "BBC News", url: "https://www.bbc.com/news/av/disability-63513393", kind: "Video",
+    summary: "A short BBC News video in which Rose explains how dyscalculia affects her day to day and the tricks that help her.", takeaway: "Talking openly can help other people understand.", themes: ["Being open", "Strategies"] },
+  { id: "stella", person: "Stella", headline: "Figuring out dyscalculia", source: "Dyscalculia Network", url: "https://dyscalculianetwork.com/stella-figuring-out-dyscalculia/", kind: "Written",
+    summary: "Stella was diagnosed at eight. Secondary school and exams brought a lot of maths worry. Now she is at university doing a course she loves, uses strategies so dyscalculia does not stop her doing well, and builds in extra time when she travels.",
+    takeaway: "Things can get better with strategies, even after hard years.", themes: ["Confidence over time", "Strategies"] },
+  { id: "savannah-article", person: "Savannah Treviño-Casias", headline: "Embracing my dyscalculia made me a better student", source: "Understood.org", url: "https://www.understood.org/en/articles/im-a-successful-student-because-i-embrace-my-dyscalculia", kind: "Written",
+    summary: "At 12, Savannah did not want extra help. In high school she decided to see dyscalculia as something that made her different, not less. With tutoring and support she caught up, grew in confidence and later arranged university support with pride.",
+    takeaway: "Accepting help can be a turning point, not a defeat.", themes: ["Confidence over time", "Asking for help"] },
+  { id: "savannah-anxiety", person: "Savannah Treviño-Casias", headline: "8 ways I manage anxiety from my learning disability", source: "Understood.org", url: "https://www.understood.org/en/articles/8-ways-i-manage-anxiety-from-my-dyscalculia", kind: "Written",
+    summary: "Savannah shares practical ways she manages the anxiety that maths used to bring, starting from a memory of freezing at the whiteboard.", takeaway: "Worry about maths is common and there are ways to manage it.", themes: ["Calm", "Strategies"] },
+  { id: "savannah-video", person: "Savannah Treviño-Casias", headline: "A college student with dyscalculia shares her story", source: "Understood.org", url: "https://www.understood.org/en/articles/video-a-college-student-with-dyscalculia-shares-her-story", kind: "Video", youtubeId: "7Oo_Uzi2AUY",
+    summary: "Savannah talks about her experiences on camera, from school to university.", takeaway: "Your path can look different and still lead somewhere great.", themes: ["University", "Confidence over time"] },
+  { id: "teen-friends", person: "A teen with dyscalculia", headline: "Why she tells friends about her learning differences", source: "Understood.org", url: "https://www.understood.org/en/articles/video-teen-with-dyscalculia-shares-why-she-tells-friends-about-her-learning-differences", kind: "Video",
+    summary: "A teenager explains why being open with friends about dyscalculia has helped her.", takeaway: "Sharing is your choice, and it can bring support.", themes: ["Being open", "Friends"] },
+  { id: "francesca", person: "Francesca, 13", headline: "Day in the life with dyscalculia", source: "Understood (YouTube)", url: "https://www.youtube.com/watch?v=P1J4e6ZKQ8Q", kind: "Video", youtubeId: "P1J4e6ZKQ8Q",
+    summary: "A 13-year-old shows how numbers turn up in an ordinary day and how she handles them.", takeaway: "Everyday strategies add up.", themes: ["Everyday life", "Strategies"] },
+  { id: "juicebox", person: "A parent", headline: "The maths mystery: how we discovered my daughter has dyscalculia", source: "Understood.org podcast", url: "https://www.understood.org/en/podcasts/everyone-gets-a-juice-box/math-mystery-dyscalculia", kind: "Podcast", youtubeId: "FFVmdBcETlU",
+    summary: "A parent's account of noticing maths difficulties and working out what was going on.", takeaway: "Families can figure things out together.", themes: ["Family", "Understanding yourself"] },
+];

@@ -1,0 +1,11 @@
+{
+  "name": "Sofie's Toolkit",
+  "short_name": "Sofie's Toolkit",
+  "description": "Sofie's Toolkit: a clean, calm copy of My Brilliant Brain in four simple steps.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf8f3",
+  "theme_color": "#faf8f3",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
